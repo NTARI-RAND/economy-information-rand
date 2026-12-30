@@ -151,4 +151,4 @@ nice -n 19 openssl speed -evp chacha20 -multi "$(nproc)" -seconds 60 -bytes 1638
 
 ---
 
-*Licensed under the [GNU Affero General Public License, version 3 only](../LICENSE) (AGPL-3.0-only), under governance registry Entry 9.*
+*Licensed under the [GNU Affero General Public License, version 3 only](../../LICENSE) (AGPL-3.0-only), under governance registry Entry 9.*
