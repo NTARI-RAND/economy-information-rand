@@ -48,6 +48,7 @@ We set these limits before the study starts:
 - **Electricity:** each phone and the tablet get a USB power meter, which leaves out the charger's loss. Until then, we use estimates, and we do not judge points 2 and 3 above. A one-hour pause each month shows the standby.
 - **Daily data:** the devices have no other use, so it shows nothing about people. We publish it too, under neutral names.
 - **Changes:** we report every change to a device or its settings.
+- **One addition:** once our team of volunteer reviewers is assembled, we will add one more variable. It is secret until then, and we will describe it in this plan before we measure it.
 - **Others can join** with their own devices. We publish no names, and only monthly totals for devices in daily use.
 
 ## Limits
